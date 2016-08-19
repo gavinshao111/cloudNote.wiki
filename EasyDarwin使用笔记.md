@@ -9,4 +9,4 @@
 然后vlc点播mp4成功。
 
 推流模式:
-mp4点播模式的时候，vlc客户端访问 rtsp_port 进行点播。而在推流模式下，直播方将视频数据上传到rtsp_port端口，easyDarwin生成dsp文件，然后vlc客户端访问 rtsp://[ip]:[http_service_port]/api/getrtsppushsessions 接口获取当前正在进行RTSP直播的列表。
+mp4点播模式的时候，vlc客户端访问 rtsp_port 进行点播。而在推流模式下，直播方将视频数据上传到rtsp_port端口，easyDarwin生成dsp文件，然后vlc客户端访问 rtsp://[ip]:[rtsp_port]/abc.sdp 播放视频。
